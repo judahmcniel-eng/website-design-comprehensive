@@ -35,7 +35,7 @@ MIT. See LICENSE.
 
 This skill is free here under MIT, and it stays free. Paid listings sell packaging, install guides, and updates, not a different skill.
 
-- Agensi: https://www.agensi.io/@judah-mcniel (individual skills from $6.66, three free: Photo Cleanup, Video Transcription, NFL Score Predictor)
+- Agensi: https://www.agensi.io/creators/judah-mcniel (individual skills from $6.66, three free: Photo Cleanup, Video Transcription, NFL Score Predictor)
 - Gumroad: https://judahmcniel5.gumroad.com (all-skills bundle $39)
 - Payhip: https://payhip.com/JudahWebsiteLLC (same catalog, same prices as Gumroad)
 
