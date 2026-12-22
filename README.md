@@ -30,3 +30,13 @@ Most source reels are lead magnets: the actual prompts, guides, and lists sit be
 ## License
 
 MIT. See LICENSE.
+
+## More skills from Judah McNiel
+
+This skill is free here under MIT, and it stays free. Paid listings sell packaging, install guides, and updates, not a different skill.
+
+- Agensi: https://www.agensi.io/@judah-mcniel (individual skills from $6.66, three free: Photo Cleanup, Video Transcription, NFL Score Predictor)
+- Gumroad: https://judahmcniel5.gumroad.com (all-skills bundle $39)
+- Payhip: https://payhip.com/JudahWebsiteLLC (same catalog, same prices as Gumroad)
+
+Catalog: Website Design Comprehensive, Anti-Slop Design Bundle (8 design skills), Claude Video Editing, SBIR Grant Writer, Closure Scout, Police Auction Buyer, Pressure Washing Lead Scout, plus the three free skills above.
